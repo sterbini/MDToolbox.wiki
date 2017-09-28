@@ -6,3 +6,6 @@ The package is (or should be) compatible with Python2 and 3. The Python distribu
 
 You can have a look to the example ipynb we prepared.
 
+https://github.com/sterbini/MDToolbox/blob/master/SWAN_pytimber_for_injectors.ipynb
+
+https://github.com/sterbini/MDToolbox/blob/master/SWAN_pytimber_for_LHC%20.ipynb
